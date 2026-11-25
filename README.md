@@ -14,13 +14,13 @@ x install triton-inference-server
 
 ## Code insight
 
-Total: **143,507** lines of code across **692** files in the top 5 languages.
+Total: **143,565** lines of code across **692** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 78,347 | 17,047 | 12,203 | 419 |
 | Sh | 28,059 | 7,234 | 5,479 | 184 |
-| Cpp | 22,423 | 3,034 | 3,070 | 33 |
+| Cpp | 22,446 | 3,041 | 3,073 | 33 |
 | Json | 4,050 | 0 | 4 | 37 |
 | CHeader | 3,626 | 1,377 | 674 | 19 |
 
@@ -38,22 +38,22 @@ Total: **143,507** lines of code across **692** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,162 · **Forks**: 1,876 · **Open issues**: 4,183 · **Contributors**: 155
+- **Stars**: 11,163 · **Forks**: 1,877 · **Open issues**: 4,183 · **Contributors**: 155
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 4097 · **Open PRs**: 128 · **Closed issues**: 3410 · **Open issues**: 773 · **Commits**: 3907
+- **Releases**: 97 · **Merged PRs**: 4098 · **Open PRs**: 130 · **Closed issues**: 3410 · **Open issues**: 773 · **Commits**: 3908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-25 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-25 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-26 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-05-28 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-11-29 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-04 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-26 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-26 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-27 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-05-29 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-11-30 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-05 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for triton-inference-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261124.yml` · 2026-11-24T10:05:56Z._
+_Snapshot: `data/card/261125.yml` · 2026-11-25T09:38:19Z._
