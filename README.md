@@ -14,15 +14,15 @@ x install triton-inference-server
 
 ## Code insight
 
-Total: **143,744** lines of code across **693** files in the top 5 languages.
+Total: **144,012** lines of code across **693** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 78,416 | 17,076 | 12,220 | 420 |
-| Sh | 28,169 | 7,252 | 5,485 | 184 |
-| Cpp | 22,446 | 3,041 | 3,073 | 33 |
+| Python | 78,568 | 17,078 | 12,229 | 420 |
+| Sh | 28,224 | 7,256 | 5,486 | 184 |
+| Cpp | 22,507 | 3,045 | 3,078 | 33 |
 | Json | 4,050 | 0 | 4 | 37 |
-| CHeader | 3,626 | 1,377 | 674 | 19 |
+| CHeader | 3,626 | 1,378 | 674 | 19 |
 
 ## Source
 
@@ -38,22 +38,22 @@ Total: **143,744** lines of code across **693** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,168 · **Forks**: 1,879 · **Open issues**: 4,183 · **Contributors**: 155
+- **Stars**: 11,173 · **Forks**: 1,881 · **Open issues**: 4,183 · **Contributors**: 156
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 4102 · **Open PRs**: 132 · **Closed issues**: 3410 · **Open issues**: 773 · **Commits**: 3912
+- **Releases**: 97 · **Merged PRs**: 4103 · **Open PRs**: 131 · **Closed issues**: 3411 · **Open issues**: 772 · **Commits**: 3913
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for triton-inference-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:14:33Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:35:23Z._
