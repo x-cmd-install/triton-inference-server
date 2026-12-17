@@ -33,27 +33,27 @@ Total: **146,461** lines of code across **702** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.75.0` (2026-11-17)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,211 · **Forks**: 1,885 · **Open issues**: 4,187 · **Contributors**: 165
+- **Stars**: 11,212 · **Forks**: 1,885 · **Open issues**: 4,187 · **Contributors**: 165
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 4134 · **Open PRs**: 115 · **Closed issues**: 3421 · **Open issues**: 766 · **Commits**: 3937
+- **Releases**: 97 · **Merged PRs**: 4136 · **Open PRs**: 114 · **Closed issues**: 3424 · **Open issues**: 763 · **Commits**: 3938
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for triton-inference-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:59:57Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:17:45Z._
