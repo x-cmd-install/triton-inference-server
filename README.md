@@ -14,12 +14,12 @@ x install triton-inference-server
 
 ## Code insight
 
-Total: **146,572** lines of code across **702** files in the top 5 languages.
+Total: **146,922** lines of code across **703** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 80,480 | 17,379 | 12,433 | 428 |
-| Sh | 28,331 | 7,266 | 5,498 | 184 |
+| Python | 80,744 | 17,477 | 12,466 | 429 |
+| Sh | 28,414 | 7,293 | 5,502 | 184 |
 | Cpp | 22,978 | 3,033 | 3,103 | 34 |
 | Json | 4,050 | 0 | 4 | 37 |
 | CHeader | 3,660 | 1,375 | 683 | 19 |
@@ -32,38 +32,38 @@ Total: **146,572** lines of code across **702** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.75.0` (2026-11-17)
-- **Last commit**: 2026-12-21
+- **Latest**: `v2.76.0` (2026-12-22)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,221 · **Forks**: 1,888 · **Open issues**: 4,189 · **Contributors**: 165
+- **Stars**: 11,222 · **Forks**: 1,887 · **Open issues**: 4,189 · **Contributors**: 165
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 4144 · **Open PRs**: 119 · **Closed issues**: 3425 · **Open issues**: 764 · **Commits**: 3942
+- **Releases**: 98 · **Merged PRs**: 4145 · **Open PRs**: 119 · **Closed issues**: 3425 · **Open issues**: 764 · **Commits**: 3943
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-aarch64.zip) | 1.0 GiB | `native/linux/arm64` |
-| [tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-x86_64.zip) | 1.0 GiB | `native/linux/x64` |
-| [tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-aarch64.zip) | 411.0 MiB | `native/linux/arm64` |
-| [tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-x86_64.zip) | 436.7 MiB | `native/linux/x64` |
-| [v2.75.0_ubuntu2404.clients.tar.gz](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/v2.75.0_ubuntu2404.clients.tar.gz) | 216.3 MiB | `native/unknown` |
+| [tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip) | 1.0 GiB | `native/linux/arm64` |
+| [tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip) | 1.0 GiB | `native/linux/x64` |
+| [tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip) | 430.9 MiB | `native/linux/arm64` |
+| [tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip) | 455.0 MiB | `native/linux/x64` |
+| [v2.76.0_ubuntu2604.clients.tar.gz](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/v2.76.0_ubuntu2604.clients.tar.gz) | 226.9 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for triton-inference-server lives in the [x-cmd/install](https:
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:46:17Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:12Z._

@@ -14,12 +14,12 @@ x install triton-inference-server
 
 ## 代码洞察
 
-合计: **146,572** 行代码（覆盖前 5 种语言、共 **702** 个文件）。
+合计: **146,922** 行代码（覆盖前 5 种语言、共 **703** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 80,480 | 17,379 | 12,433 | 428 |
-| Sh | 28,331 | 7,266 | 5,498 | 184 |
+| Python | 80,744 | 17,477 | 12,466 | 429 |
+| Sh | 28,414 | 7,293 | 5,502 | 184 |
 | Cpp | 22,978 | 3,033 | 3,103 | 34 |
 | Json | 4,050 | 0 | 4 | 37 |
 | CHeader | 3,660 | 1,375 | 683 | 19 |
@@ -32,38 +32,38 @@ x install triton-inference-server
 
 ## 发布
 
-- **最新版本**: `v2.75.0` (2026-11-17)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v2.76.0` (2026-12-22)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 11,221 · **Fork**: 1,888 · **开放 issue**: 4,189 · **贡献者**: 165
+- **Star**: 11,222 · **Fork**: 1,887 · **开放 issue**: 4,189 · **贡献者**: 165
 
 ## 累计统计
 
-- **发布数**: 97 · **已合并 PR**: 4144 · **开放 PR**: 119 · **已关闭 issue**: 3425 · **开放 issue**: 764 · **提交数**: 3942
+- **发布数**: 98 · **已合并 PR**: 4145 · **开放 PR**: 119 · **已关闭 issue**: 3425 · **开放 issue**: 764 · **提交数**: 3943
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-aarch64.zip) | 1.0 GiB | `native/linux/arm64` |
-| [tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver-2.75.0+nv26.11-cu135-cp312-manylinux_2_34-x86_64.zip) | 1.0 GiB | `native/linux/x64` |
-| [tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-aarch64.zip) | 411.0 MiB | `native/linux/arm64` |
-| [tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/tritonserver_sdk-2.75.0+nv26.11-cu135-cp312-manylinux_2_28-x86_64.zip) | 436.7 MiB | `native/linux/x64` |
-| [v2.75.0_ubuntu2404.clients.tar.gz](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.75.0/v2.75.0_ubuntu2404.clients.tar.gz) | 216.3 MiB | `native/unknown` |
+| [tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip) | 1.0 GiB | `native/linux/arm64` |
+| [tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip) | 1.0 GiB | `native/linux/x64` |
+| [tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-aarch64.zip) | 430.9 MiB | `native/linux/arm64` |
+| [tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/tritonserver_sdk-2.76.0+nv26.12-cu135-cp314-manylinux_2_28-x86_64.zip) | 455.0 MiB | `native/linux/x64` |
+| [v2.76.0_ubuntu2604.clients.tar.gz](https://github.com/NVIDIA/triton-inference-server/releases/download/v2.76.0/v2.76.0_ubuntu2604.clients.tar.gz) | 226.9 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ triton-inference-server 的安装元数据由 [x-cmd/install](https://github.com
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:46:18Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:54:13Z._
